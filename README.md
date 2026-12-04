@@ -1,5 +1,9 @@
 # Tartarus Dialer
 <p align="center">
+  <img src="https://raw.githubusercontent.com/onknight/Tartarus-Dialer-/main/6540.jpg" alt="Tartarus Dialer Top Preview" width="400">
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/onknight/Tartarus-Dialer-/main/Sanple.jpg" alt="Tartarus Dialer Preview" width="400">
 </p>
 
