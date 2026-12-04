@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <!-- Wallpaper layer. The default is a drawable background; a chosen photo is set in code. -->
+    <ImageView
+        android:id="@+id/wallpaper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_default"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop" />
+
+    <!-- Darkening overlay so text stays readable on any wallpaper (strength is a setting). -->
+    <View
+        android:id="@+id/scrim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/scrim"
+        android:importantForAccessibility="no" />
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="6dp">
+
+            <!-- Favourites: two rows of three slots, filled in by MainActivity. -->
+            <LinearLayout
+                android:id="@+id/favRow1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+
+            <LinearLayout
+                android:id="@+id/favRow2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+
+            <!-- Dial pad -->
+            <LinearLayout
+                android:id="@+id/dialPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical"
+                android:padding="10dp"
+                android:tag="a:panel">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/numberDisplay"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:accessibilityLiveRegion="polite"
+                        android:contentDescription="@string/cd_dialpad_number"
+                        android:ellipsize="start"
+                        android:gravity="center_vertical|start"
+                        android:hint="@string/enter_number"
+                        android:maxLines="1"
+                        android:paddingStart="8dp"
+                        android:paddingEnd="8dp"
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_secondary"
+                        android:textSize="28sp" />
+
+                    <ImageButton
+                        android:id="@+id/backspace"
+                        android:layout_width="56dp"
+                        android:layout_height="46dp"
+                        android:background="@drawable/bg_key"
+                        android:contentDescription="@string/cd_delete_digit"
+                        android:padding="12dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_backspace" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="4dp"
+                    android:background="#22FFFFFF"
+                    android:importantForAccessibility="no" />
+
+                <!-- Keypad rows are built (and resized to fit the screen) in MainActivity. -->
+                <LinearLayout
+                    android:id="@+id/keypad"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <LinearLayout
+                    android:id="@+id/callButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:layout_marginTop="8dp"
+                    android:clickable="true"
+                    android:contentDescription="@string/cd_call_button"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:tag="a:solid:27">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_call" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:importantForAccessibility="no"
+                        android:letterSpacing="0.08"
+                        android:tag="a:ontext"
+                        android:text="@string/call"
+                        android:textColor="@color/accent_dark"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Replaces the dial pad while favourites are being edited. -->
+            <LinearLayout
+                android:id="@+id/editPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:tag="a:panel"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/edit_hint"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp" />
+
+                <CheckBox
+                    android:id="@+id/confirmCheck"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:minHeight="52dp"
+                    android:tag="a:check"
+                    android:text="@string/confirm_calls"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp" />
+
+                <Button
+                    android:id="@+id/aboutButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp"
+                    android:tag="a:outline:26"
+                    android:text="@string/about_button"
+                    android:textAllCaps="false"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Pushes the bottom bar down on tall screens. -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:importantForAccessibility="no"
+                android:minHeight="6dp" />
+
+            <!-- Bottom bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/navPhonebook"
+                    style="@style/NavItem">
+
+                    <ImageView
+                        style="@style/NavIcon"
+                        android:src="@drawable/ic_person" />
+
+                    <TextView
+                        style="@style/NavLabel"
+                        android:text="@string/nav_phonebook" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/navRecents"
+                    style="@style/NavItem">
+
+                    <ImageView
+                        style="@style/NavIcon"
+                        android:src="@drawable/ic_recents" />
+
+                    <TextView
+                        style="@style/NavLabel"
+                        android:text="@string/nav_recents" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/navWallpaper"
+                    style="@style/NavItem">
+
+                    <ImageView
+                        style="@style/NavIcon"
+                        android:src="@drawable/ic_wallpaper" />
+
+                    <TextView
+                        style="@style/NavLabel"
+                        android:text="@string/nav_wallpaper" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/navEdit"
+                    style="@style/NavItem"
+                    android:contentDescription="@string/cd_edit_button">
+
+                    <ImageView
+                        android:id="@+id/navEditIcon"
+                        style="@style/NavIcon"
+                        android:src="@drawable/ic_edit" />
+
+                    <TextView
+                        android:id="@+id/navEditLabel"
+                        style="@style/NavLabel"
+                        android:text="@string/edit" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

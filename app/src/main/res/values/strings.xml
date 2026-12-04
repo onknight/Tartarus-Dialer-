@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tartarus Dialer</string>
+
+    <!-- Main screen -->
+    <string name="add_favourite">Add</string>
+    <string name="cd_add_favourite">Empty favourite spot. Add a favourite.</string>
+    <string name="cd_call_favourite">Call %1$s</string>
+    <string name="cd_edit_favourite">Edit %1$s</string>
+
+    <string name="edit">Edit</string>
+    <string name="done">Done</string>
+    <string name="cd_edit_button">Edit favourites</string>
+    <string name="cd_done_button">Finish editing favourites</string>
+    <string name="edit_hint">Tap a favourite to change its contact, photo or position. Tap Done when you are finished.</string>
+    <string name="confirm_calls">Ask before calling a favourite</string>
+
+    <!-- Dial pad -->
+    <string name="enter_number">Enter number</string>
+    <string name="cd_delete_digit">Delete last digit. Long press to clear everything.</string>
+    <string name="cd_star">Star</string>
+    <string name="cd_pound">Pound</string>
+    <string name="cd_zero">Zero. Long press for plus.</string>
+    <string name="cd_dialpad_number">Number to call</string>
+    <string name="call">CALL</string>
+    <string name="cd_call_button">Call this number</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_phonebook">Phonebook</string>
+    <string name="nav_recents">Recents</string>
+    <string name="nav_wallpaper">Wallpaper</string>
+
+    <!-- About -->
+    <string name="about_button">About Tartarus Dialer</string>
+    <string name="about_body">Version %1$s\n\nA simple, friendly phone dialer by Onknight Studios.\n\nNo adverts. No accounts. No tracking. Your contacts and photos never leave this phone.</string>
+    <string name="ok">OK</string>
+
+    <!-- Dialogs -->
+    <string name="cancel">Cancel</string>
+    <string name="call_action">Call</string>
+    <string name="confirm_call_title">Call %1$s?</string>
+    <string name="edit_change_contact">Change contact</string>
+    <string name="edit_change_photo">Change photo</string>
+    <string name="edit_move_earlier">Move earlier</string>
+    <string name="edit_move_later">Move later</string>
+    <string name="edit_remove">Remove from favourites</string>
+    <string name="remove_title">Remove %1$s?</string>
+    <string name="remove_message">They will no longer appear on the main screen. Your contact is not deleted.</string>
+    <string name="remove_action">Remove</string>
+    <string name="photo_dialog_title">Photo for %1$s</string>
+    <string name="photo_gallery">Choose from gallery</string>
+    <string name="photo_contact">Use contact\'s photo</string>
+    <string name="photo_none">No photo (show initial)</string>
+
+    <!-- Toasts -->
+    <string name="toast_enter_number_first">Type a number first</string>
+    <string name="toast_wallpaper_saved">Wallpaper saved</string>
+    <string name="toast_no_app">No app available to do that</string>
+    <string name="toast_no_number">No number saved for this favourite</string>
+    <string name="toast_photo_failed">Couldn\'t use that photo</string>
+    <string name="toast_call_permission">Direct calling wasn\'t allowed, so the dialer was opened instead</string>
+
+    <!-- Wallpaper -->
+    <string name="wallpaper_title">Wallpaper and colour</string>
+    <string name="wallpaper_hint_preview">This is how your background looks. Darken it if names and numbers are hard to read.</string>
+    <string name="wallpaper_hint_crop">Drag the photo to move it. Pinch, or use + and −, to zoom. Then tap Save.</string>
+    <string name="wallpaper_overlay_label">Darken background (easier to read)</string>
+    <string name="cd_overlay_seek">Background darkness</string>
+    <string name="wallpaper_choose">Choose a photo</string>
+    <string name="wallpaper_restore">Restore default background</string>
+    <string name="wallpaper_restore_title">Restore default?</string>
+    <string name="wallpaper_restore_message">Your chosen photo will be removed and the original background will return.</string>
+    <string name="wallpaper_restore_action">Restore</string>
+    <string name="wallpaper_save">Save wallpaper</string>
+    <string name="wallpaper_preview_cd">Preview of the current background</string>
+    <string name="wallpaper_crop_cd">Photo position. Drag to move it, pinch to zoom.</string>
+    <string name="colour_label">Highlight colour</string>
+    <string name="cd_hue_seek">Custom colour. Slide to mix your own.</string>
+    <string name="cd_swatch_selected">%1$s, selected</string>
+    <string-array name="swatch_names">
+        <item>Ember orange</item>
+        <item>Gold</item>
+        <item>Lime green</item>
+        <item>Aqua</item>
+        <item>Sky blue</item>
+        <item>Violet</item>
+        <item>Rose pink</item>
+        <item>Silver</item>
+    </string-array>
+    <string name="zoom_in">+</string>
+    <string name="zoom_out">−</string>
+    <string name="cd_zoom_in">Zoom in</string>
+    <string name="cd_zoom_out">Zoom out</string>
+
+    <!-- Phonebook -->
+    <string name="phonebook_title">Phonebook</string>
+    <string name="phonebook_pick_title">Choose a favourite</string>
+    <string name="back">Back</string>
+    <string name="cd_back">Back to main screen</string>
+    <string name="search_hint">Search name or number</string>
+    <string name="cd_contact_row">%1$s, %2$s</string>
+    <string name="phonebook_need_permission">Tartarus Dialer needs permission to show your contacts. They stay on your phone.</string>
+    <string name="phonebook_allow">Allow contacts</string>
+    <string name="phonebook_open_settings">Open settings</string>
+    <string name="phonebook_no_contacts">No contacts found</string>
+    <string name="phonebook_no_matches">No matches</string>
+</resources>

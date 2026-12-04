@@ -1,0 +1,182 @@
+# TARTARUS DIALER
+### Onknight Studios — Initial Development Outline
+
+**Project name:** Tartarus Dialer  
+**Developer:** Onknight Studios  
+**Platform:** Android phones and tablets  
+**Development language:** Java  
+**Design philosophy:** Simple. Intuitive. Accessible. Bloat-free.
+
+## 1. Project Vision
+
+Build a clean, lightweight Android dialer that puts the people users call most directly in front of them.
+
+The application should be particularly easy for seniors and people who have difficulty navigating complicated interfaces.
+
+No unnecessary menus, clutter, advertisements, subscriptions, accounts, or tracking.
+
+The user should be able to open the application, recognize the person they want to call, and make the call with minimal effort.
+
+## 2. Main Screen Layout
+
+The main screen should have three primary sections.
+
+### A. Favourite Contacts — Top Section
+
+Display up to six favourite contacts prominently at the top of the screen.
+
+Each favourite contact should have:
+
+- A large, clear contact photograph.
+- The person's name displayed underneath.
+- A large, easily identifiable touch area.
+- One-touch calling.
+
+Users must be able to:
+
+- Add contacts to favourites.
+- Remove favourites.
+- Change the order of favourites.
+- Select or change each person's photograph.
+- Use an existing contact photograph or choose an image from their device.
+
+**Important:** Contact photographs should be a major part of the design, not tiny decorative icons. Users should be able to recognize their favourite contacts immediately.
+
+If fewer than six favourites are configured, use the available space sensibly without making the screen look unfinished.
+
+### B. Dial Pad — Centre Section
+
+Provide a traditional telephone number pad.
+
+- Large, clearly labelled numbers.
+- Comfortable spacing between buttons.
+- Easy-to-read typography.
+- Clearly visible call button.
+- Simple number entry and editing.
+
+The dial pad should be immediately accessible without opening another screen.
+
+### C. Phonebook — Separate Access
+
+Provide a clearly labelled Phonebook button.
+
+This opens the user's regular Android contacts so they can find and call someone who isn't in their favourites.
+
+The phonebook should have:
+
+- Search functionality.
+- Readable contact names.
+- Contact photographs where available.
+- Simple calling functionality.
+
+## 3. Wallpaper and Appearance
+
+Allow users to personalize the application's background.
+
+Users should be able to:
+
+- Select a photograph from their gallery.
+- Choose their own wallpaper.
+- Position and crop the image.
+- Restore the default background.
+
+The interface must remain readable regardless of the selected wallpaper.
+
+Use appropriate contrast, text backgrounds or subtle overlays where necessary. Wallpaper must never interfere with buttons, photographs, names or accessibility.
+
+## 4. Accessibility — Especially for Seniors
+
+Accessibility is a core design requirement, not an optional extra.
+
+Include:
+
+- Large touch targets.
+- Large, readable text.
+- High-contrast interface elements.
+- Clearly labelled buttons.
+- Straightforward navigation.
+- Compatibility with Android TalkBack.
+- Support for Android display-size and font-size settings.
+- No reliance on tiny icons or complicated gestures.
+
+Avoid placing important functions behind hidden menus.
+
+The favourite contacts should be visually recognizable and easy to select.
+
+Where practical, offer an optional setting for confirmation before placing a favourite-contact call. Keep direct one-touch calling as the default experience.
+
+## 5. Android Integration
+
+Use Android's supported calling and contact interfaces.
+
+- Request only the permissions actually needed.
+- Integrate with the Android contact provider.
+- Support initiating calls through Android's Telecom framework.
+- Investigate implementing the full Android default dialer role.
+- If operating as the default dialer, implement the required incoming-call and in-call interfaces.
+- Respect Android privacy and security restrictions.
+
+The application should work with the device's existing SIM and telephone service. It is not intended to be an internet-calling service.
+
+## 6. Performance and Privacy
+
+- Native Java Android application.
+- Lightweight and responsive.
+- Avoid unnecessary third-party libraries.
+- No advertisements.
+- No user accounts.
+- No analytics or tracking.
+- No external servers required for ordinary operation.
+- Store user preferences and wallpaper settings locally.
+- Do not transmit contact information or photographs.
+
+## 7. Initial Navigation
+
+Keep navigation straightforward:
+
+1. **Phone:** Main screen with favourites and dial pad.
+2. **Phonebook:** Full contact list.
+3. **Recents:** Recent calls, if supported by the chosen Android integration.
+4. **Wallpaper:** Personalization settings.
+
+Avoid adding features simply to make the application appear more complicated or feature-rich.
+
+## 8. Design Direction
+
+The application should have its own visual identity under Onknight Studios.
+
+**Name:** TARTARUS DIALER
+
+The visual theme can draw inspiration from ancient Greek mythology and the underworld, but the actual telephone interface must remain clean, modern, friendly and accessible.
+
+Do not make the interface dark, intimidating or difficult to read just because of the mythology behind its name.
+
+The branding and the usability should complement each other.
+
+## 9. Development Approach
+
+Build the application incrementally.
+
+**Phase 1:** Main screen, six favourite contact positions, photographs and dial pad.
+
+**Phase 2:** Contact selection, phonebook integration and calling functionality.
+
+**Phase 3:** Wallpaper selection and personalization.
+
+**Phase 4:** Accessibility improvements, tablet layouts and testing.
+
+**Phase 5:** Android default dialer integration, including incoming-call and in-call functionality if supported by the implementation.
+
+Test on the OnePlus 13 and ensure the design adapts properly to different screen sizes.
+
+Before expanding the feature set, make sure the basic calling experience is reliable.
+
+## Final Development Principle
+
+Tartarus Dialer should make using a telephone easier, not harder.
+
+A senior should be able to open the application, see a photograph of their family member, tap that photograph and call them.
+
+That is the experience we are building.
+
+**TARTARUS DIALER — ONKNIGHT STUDIOS**
