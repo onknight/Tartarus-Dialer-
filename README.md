@@ -1,4 +1,7 @@
 # Tartarus Dialer
+<p align="center">
+  <img src="https://raw.githubusercontent.com/onknight/Tartarus-Dialer-/main/Sanple.jpg" alt="Tartarus Dialer Preview" width="400">
+</p>
 
 **Onknight Studios** · Android (phones and tablets) · Java · no third-party libraries
 
