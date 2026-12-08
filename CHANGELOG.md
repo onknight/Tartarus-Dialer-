@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0
+- **Fixed:** the Recents button did nothing on many phones (including OnePlus/ColorOS). It asked Android for "any call log app", and most phones don't have one that answers.
+- **Added:** Tartarus's own Recents screen: recent calls with names and photos, missed calls in red, grouped repeat calls, 12-hour times, tap to call back.
+- **Added:** `READ_CALL_LOG` permission, asked the first time Recents opens. If refused, the screen offers to open the phone's own call history instead.
+
 ## 0.3.1
 - Main screen fits without scrolling; sizes adapt to the phone.
 - Edit moved to the bottom bar; edit mode replaces the dial pad with a help panel.

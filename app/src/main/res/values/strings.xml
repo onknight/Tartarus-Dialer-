@@ -104,4 +104,22 @@
     <string name="phonebook_open_settings">Open settings</string>
     <string name="phonebook_no_contacts">No contacts found</string>
     <string name="phonebook_no_matches">No matches</string>
+    <!-- Recents -->
+    <string name="recents_title">Recents</string>
+    <string name="recents_need_permission">Tartarus Dialer needs permission to show your recent calls. They stay on your phone.</string>
+    <string name="recents_allow">Allow call history</string>
+    <string name="recents_use_phone_app">Use phone\'s call history</string>
+    <string name="recents_empty">No recent calls</string>
+    <string name="recents_incoming">Incoming call</string>
+    <string name="recents_outgoing">Outgoing call</string>
+    <string name="recents_missed">Missed call</string>
+    <string name="recents_voicemail">Voicemail</string>
+    <string name="recents_declined">Declined call</string>
+    <string name="recents_blocked">Blocked call</string>
+    <string name="recents_call">Call</string>
+    <string name="recents_private">Private number</string>
+    <string name="recents_today">Today %1$s</string>
+    <string name="recents_yesterday">Yesterday %1$s</string>
+    <string name="cd_recent_row">%1$s, %2$s, %3$s. Tap to call back.</string>
+    <string name="toast_private_number">A private number can\'t be called back</string>
 </resources>

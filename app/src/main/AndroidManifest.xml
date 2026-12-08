@@ -3,9 +3,11 @@
 
     <!-- Only what Phase 2 actually needs.
          READ_CONTACTS: show the phonebook and pick favourites.
-         CALL_PHONE:    place a call with one touch. If denied, the system dialer is used instead. -->
+         CALL_PHONE:    place a call with one touch. If denied, the system dialer is used instead.
+         READ_CALL_LOG: show the Recents list. If denied, the phone's own call history can be opened. -->
     <uses-permission android:name="android.permission.READ_CONTACTS" />
     <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_CALL_LOG" />
 
     <uses-feature
         android:name="android.hardware.telephony"
@@ -38,6 +40,10 @@
             android:name=".PhonebookActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize|stateHidden" />
+
+        <activity
+            android:name=".RecentsActivity"
+            android:exported="false" />
 
     </application>
 

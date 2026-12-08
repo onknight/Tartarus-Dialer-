@@ -36,11 +36,18 @@ Full design brief: `docs/Tartarus-Dialer-Outline.txt`. Visual reference: `docs/m
 - Also used as the contact picker for favourites.
 - If contacts permission is refused, it explains why and offers "Allow contacts" or "Open settings".
 
+**Recents** (bottom button)
+- Your recent calls, newest first, with the contact's name and photo when they're in your phonebook.
+- Each line says what kind of call it was: incoming, outgoing, **missed (in red)**, declined, blocked or voicemail. Several calls in a row from the same person are grouped, e.g. "Missed call (3)".
+- Times are 12-hour with AM/PM: "Today 3:42 PM", "Yesterday 9:10 AM", a weekday for the last week, then a date like 12/05/26.
+- Tap a line to call back (it asks first if **Ask before calling** is on). Private numbers can't be called back.
+- Updates every time you come back to it. If call-history permission is refused, it explains why and offers "Allow call history", or "Use phone's call history" to open the phone's own list.
+
 **Calling**
 - CALL button and favourites place the call directly (needs the Call permission, asked on first use).
 - If the permission is declined, the number is passed to the system dialer instead, so calling never just fails.
 
-**Permissions requested:** `READ_CONTACTS` (phonebook and picking), `CALL_PHONE` (one-touch calls). Nothing else, no internet.
+**Permissions requested:** `READ_CONTACTS` (phonebook and picking), `CALL_PHONE` (one-touch calls), `READ_CALL_LOG` (Recents). Nothing else, no internet.
 
 **Wallpaper** (bottom button)
 - Choose any photo from the gallery, drag to position it and pinch (or use the big + / - buttons) to zoom. The frame has exactly the shape of the phone screen, so what you see is what you get.
@@ -61,7 +68,6 @@ Full design brief: `docs/Tartarus-Dialer-Outline.txt`. Visual reference: `docs/m
 - Softer visuals: glass-style panels, lighter digits, shaded keys, a centred CALL button, round bottom-bar buttons.
 
 ### Still placeholder
-- **Recents** opens the system call log. Our own list needs `READ_CALL_LOG` and is planned alongside default-dialer work (Phase 5).
 - The default background is a generated gradient (`res/drawable/bg_default.xml`) until the real artwork is dropped in.
 - The Wallpaper screen is portrait-only and panning needs a finger drag (zoom has buttons). Main screen and phonebook are not tuned for tablets yet (Phase 4).
 

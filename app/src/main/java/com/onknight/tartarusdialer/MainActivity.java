@@ -8,7 +8,6 @@ import android.content.res.ColorStateList;
 import android.graphics.Typeface;
 import android.net.Uri;
 import android.os.Bundle;
-import android.provider.CallLog;
 import android.text.SpannableStringBuilder;
 import android.text.Spanned;
 import android.text.style.ForegroundColorSpan;
@@ -611,8 +610,8 @@ public class MainActivity extends BaseCallActivity {
 
         findViewById(R.id.navPhonebook).setOnClickListener(v ->
                 startActivity(new Intent(this, PhonebookActivity.class)));
-        // Recents still opens the system call log for now (our own list needs READ_CALL_LOG).
-        findViewById(R.id.navRecents).setOnClickListener(v -> openRecents());
+        findViewById(R.id.navRecents).setOnClickListener(v ->
+                startActivity(new Intent(this, RecentsActivity.class)));
         findViewById(R.id.navWallpaper).setOnClickListener(v ->
                 startActivity(new Intent(this, WallpaperActivity.class)));
         navEdit.setOnClickListener(v -> setEditing(!editing));
@@ -635,16 +634,6 @@ public class MainActivity extends BaseCallActivity {
 
     private void refreshNumber() {
         numberDisplay.setText(number.toString());
-    }
-
-    private void openRecents() {
-        Intent i = new Intent(Intent.ACTION_VIEW);
-        i.setType(CallLog.Calls.CONTENT_TYPE);
-        try {
-            startActivity(i);
-        } catch (ActivityNotFoundException e) {
-            toast(R.string.toast_no_app);
-        }
     }
 
     private int dp(float value) {
